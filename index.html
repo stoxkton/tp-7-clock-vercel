@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#000000">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="TP-7">
+<link rel="manifest" href="data:application/octet-stream;base64,eyJiYWNrZ3JvdW5kX2NvbG9yIjoiIzAwMDAwMCIsImRlc2NyaXB0aW9uIjoiVFAtNyBzdHlsZSBjbG9jayB3aXRoIEFtZXJpY2FuIEZvcmsgd2VhdGhlci4iLCJkaXNwbGF5Ijoic3RhbmRhbG9uZSIsImljb25zIjpbeyJwdXJwb3NlIjoiYW55Iiwic2l6ZXMiOiIxOTJ4MTkyIiwic3JjIjoiaWNvbi0xOTIucG5nIiwidHlwZSI6ImltYWdlL3BuZyJ9LHsicHVycG9zZSI6ImFueSIsInNpemVzIjoiNTEyeDUxMiIsInNyYyI6Imljb24tNTEyLnBuZyIsInR5cGUiOiJpbWFnZS9wbmcifV0sIm5hbWUiOiJUUC03IENsb2NrIiwib3JpZW50YXRpb24iOiJwb3J0cmFpdCIsInNjb3BlIjoiLi4vIiwic2hvcnRfbmFtZSI6IlRQLTciLCJzdGFydF91cmwiOiIuLi9pbmRleC5odG1sIiwidGhlbWVfY29sb3IiOiIjMDAwMDAwIn0=">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAFhklEQVR4nO3cQW4bNxSAYVrIUkuvfYbCQJEzFDlGF4aOEHQd5AiCEfQYQc9gBBFyBq+99AG6YEFMZ4ackfhIPvL938qxZXks/XjkSPHcHY9Ht+X9/X3zNhjSZh53iVvQDYJYJ+sBkQ5WLWs5LG9EPYhZtjEPiHqQNivkkPgasGrayWH1s0BaqOUw+zewk29mZRMNXGHPC4lADBMIWQgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACgW8fjsfUhoGOH1geAvt39/Pmr9TGgY0wgZCEgZCEgZCEgZCEgZCEgZCEgZCEgZCEgZCEgZCEgZCEgZPnQ+gC0eHn5ce23fPz4e4kj6YvRd+NvyGUPg0lZCWizmE+f/rj2Pr9//yd9Aws9DR5QrJsbctkjlpTOkh7//i19g8ufvzbvZMw90LKbQsWkf0roKRyPzpJyDBVQq25iwk8fuKRBApql07abpVhJA2TUfUDK05nxhzdSRh0HNE1HeTczs4HUdUZdBtRvOjPTgdRpRp0FNEw6U11n1FNAoZ5h0pmaZdRLQ328mfry8mPseoLw201/Zc06eCXaSDoz4UxN+ShSHZDNdKb0Z6R3CaMe9/8Vre2RxCgNiHoC5Q2pW8JIJ0bncqZrAlFPgs5RpCgg6tmksCEtAVHPTtoaUrEH8o8F6VzFb4ma74faTyDquY1/xJrPocYBUU8ODQ21DIh68jVvqFlA1COlbUNtAmq+cg+pyaPaICDO2MU1PLdvtoRRT8znz3/d8F2tHs/aAbH1SfP15DRUeQhVDYh60kI3X79+ue0e6jdULyA2zjvdXM9UtUe79hLG+Im5bdlaqvwIVwqIxSstf/GaqrmQ1QiIetJk6/GqNdT+zVTjStRTU/GAGD8JReupM4TKBsSZ1x6lZ0/RZ6HGEsb4WSV12pVQ4ZEvGBCLV0K1rU/phYxNdAO9b5ynSgXE+ImpX0/RIcQEqmqk2eMVCYjxk1a/nnJDiAlUT4XTrvrkA2L8rGq+eBUaQkygGprXU45wQLz0vKStHtnnqMgEYv0KVNVT4nlhCatBQz2FSAbE9nlG4WmX+FaaCVSKqsWrnJ4uNF7H+fyc+Orp9LTnTozU4wSvD9T7+pXuZilRkv56BK8txASap3O5XKb//PbtefXG/oNlRvrrkWU6oGk6s25iQjH+e2MZGanHSW2ie1y/Qj2Xy2VnPVOn09MsJqfytGuV4LmYxQk0TSfzrnxD5/Pz+fz8+vrqP2ln/DiDp/GC9QSn05PNepy1gErU4yYr18PDw7Vnc70zFFDpesLsMdWQQEB97aBl6wl8PTtfZtRAah9tZQL5qSBez/K0K2yrZX+QWiYCKl3PbONsqiETAZVg7RXnmPEDKjF+NuuxM4TGD0gcs2cqNyDlp2CFdj9uRz36h5DIiRgT6Dq9vNtVDQFdgcVraeSAZNevG+rRv4rlGzkgQcyeGALaRj0JBLQX9awioA2cdqURUMr9/b3/gPETQ0Apb29vjnqSCGgD9aQRELIQELKMHJB/Ifjx8bHVAcT+7HAkIweECggIWQYPqOEqZmH9cvkB+UuE+MuFoC8iF3kZfAK5RkPIyPhxFgJCUSYCqjyE7IwfZyQgV7EhU/U4OwEFRRsa+3+vrhIIqJcTsTAVCjUU6uli/EhdZ9PWBCrXUF/1CLIVkCvTkNl6nM1rJIa/tvEN5fzdj+V0PHMTKJiOohumkb+w5uyuDOJK9TdeaNzrNB2uVC9p9vejs2kUOzPvNB1xBPSf5VXD0zeDJ7aEuZ5XMVME1y9neRMNEQSELJIB9fKehmWy65djAiFTkYAYQjqVeF6EAxKcjShE9jliCUMW+YDYSuskvn32mEDI8i+cxtE2hff+vwAAAABJRU5ErkJggg==">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAFhklEQVR4nO3cQW4bNxSAYVrIUkuvfYbCQJEzFDlGF4aOEHQd5AiCEfQYQc9gBBFyBq+99AG6YEFMZ4ackfhIPvL938qxZXks/XjkSPHcHY9Ht+X9/X3zNhjSZh53iVvQDYJYJ+sBkQ5WLWs5LG9EPYhZtjEPiHqQNivkkPgasGrayWH1s0BaqOUw+zewk29mZRMNXGHPC4lADBMIWQgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACgW8fjsfUhoGOH1geAvt39/Pmr9TGgY0wgZCEgZCEgZCEgZCEgZCEgZCEgZCEgZCEgZCEgZCEgZCEgZPnQ+gC0eHn5ce23fPz4e4kj6YvRd+NvyGUPg0lZCWizmE+f/rj2Pr9//yd9Aws9DR5QrJsbctkjlpTOkh7//i19g8ufvzbvZMw90LKbQsWkf0roKRyPzpJyDBVQq25iwk8fuKRBApql07abpVhJA2TUfUDK05nxhzdSRh0HNE1HeTczs4HUdUZdBtRvOjPTgdRpRp0FNEw6U11n1FNAoZ5h0pmaZdRLQ328mfry8mPseoLw201/Zc06eCXaSDoz4UxN+ShSHZDNdKb0Z6R3CaMe9/8Vre2RxCgNiHoC5Q2pW8JIJ0bncqZrAlFPgs5RpCgg6tmksCEtAVHPTtoaUrEH8o8F6VzFb4ma74faTyDquY1/xJrPocYBUU8ODQ21DIh68jVvqFlA1COlbUNtAmq+cg+pyaPaICDO2MU1PLdvtoRRT8znz3/d8F2tHs/aAbH1SfP15DRUeQhVDYh60kI3X79+ue0e6jdULyA2zjvdXM9UtUe79hLG+Im5bdlaqvwIVwqIxSstf/GaqrmQ1QiIetJk6/GqNdT+zVTjStRTU/GAGD8JReupM4TKBsSZ1x6lZ0/RZ6HGEsb4WSV12pVQ4ZEvGBCLV0K1rU/phYxNdAO9b5ynSgXE+ImpX0/RIcQEqmqk2eMVCYjxk1a/nnJDiAlUT4XTrvrkA2L8rGq+eBUaQkygGprXU45wQLz0vKStHtnnqMgEYv0KVNVT4nlhCatBQz2FSAbE9nlG4WmX+FaaCVSKqsWrnJ4uNF7H+fyc+Orp9LTnTozU4wSvD9T7+pXuZilRkv56BK8txASap3O5XKb//PbtefXG/oNlRvrrkWU6oGk6s25iQjH+e2MZGanHSW2ie1y/Qj2Xy2VnPVOn09MsJqfytGuV4LmYxQk0TSfzrnxD5/Pz+fz8+vrqP2ln/DiDp/GC9QSn05PNepy1gErU4yYr18PDw7Vnc70zFFDpesLsMdWQQEB97aBl6wl8PTtfZtRAah9tZQL5qSBez/K0K2yrZX+QWiYCKl3PbONsqiETAZVg7RXnmPEDKjF+NuuxM4TGD0gcs2cqNyDlp2CFdj9uRz36h5DIiRgT6Dq9vNtVDQFdgcVraeSAZNevG+rRv4rlGzkgQcyeGALaRj0JBLQX9awioA2cdqURUMr9/b3/gPETQ0Apb29vjnqSCGgD9aQRELIQELKMHJB/Ifjx8bHVAcT+7HAkIweECggIWQYPqOEqZmH9cvkB+UuE+MuFoC8iF3kZfAK5RkPIyPhxFgJCUSYCqjyE7IwfZyQgV7EhU/U4OwEFRRsa+3+vrhIIqJcTsTAVCjUU6uli/EhdZ9PWBCrXUF/1CLIVkCvTkNl6nM1rJIa/tvEN5fzdj+V0PHMTKJiOohumkb+w5uyuDOJK9TdeaNzrNB2uVC9p9vejs2kUOzPvNB1xBPSf5VXD0zeDJ7aEuZ5XMVME1y9neRMNEQSELJIB9fKehmWy65djAiFTkYAYQjqVeF6EAxKcjShE9jliCUMW+YDYSuskvn32mEDI8i+cxtE2hff+vwAAAABJRU5ErkJggg==">
+<title>TP-7 Clock</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{height:100%}
+body{margin:0;background:#111;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Helvetica,Arial,sans-serif;overflow:hidden}
+button{font:inherit;border:0;background:none;color:inherit;cursor:pointer;min-height:36px;min-width:36px}
+.device{overflow:hidden;position:relative;height:100dvh;max-width:540px;margin:0 auto;display:flex;flex-direction:column;background:linear-gradient(160deg,#e8e8ea,#cfcfd3 55%,#bdbdc2);color:#222;transition:background .45s,color .45s;box-shadow:0 0 60px rgba(0,0,0,.55)}
+body.black .device{background:linear-gradient(160deg,#2a2a2c,#171718 55%,#0c0c0d);color:#ddd}
+/* ---------- black top ---------- */
+.top{position:relative;background:#000;color:#fff;border-radius:0 0 30px 30px;padding:calc(env(safe-area-inset-top,0px) + 26px) 26px 22px;flex:0 0 auto;z-index:2}
+.date{text-align:center;font-size:clamp(17px,4.6vw,21px);font-weight:500;color:#e8e8e8;letter-spacing:.01em}
+.time{text-align:center;font-size:clamp(88px,27vw,148px);line-height:1.02;font-weight:700;letter-spacing:-.035em;font-variant-numeric:tabular-nums;margin:2px 0 6px}
+.time .ampm{font-size:.22em;font-weight:600;letter-spacing:0;color:#aaa;vertical-align:.9em;margin-left:.08em}
+.toprow{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-top:4px}
+.weather{min-width:118px}
+.weather .temp{font-size:21px;font-weight:600}
+.weather .cond{font-size:14px;color:#ddd;margin-top:1px}
+.weather .hilo{font-size:13px;color:#999;margin-top:1px;font-variant-numeric:tabular-nums}
+.weather .place{font-size:11px;color:#777;letter-spacing:.08em;text-transform:uppercase;margin-top:5px}
+.gauges{display:flex;gap:14px}
+.gauge{position:relative;width:58px;height:58px;text-align:center}
+.gauge svg{width:58px;height:58px;transform:rotate(-90deg)}
+.gauge circle{fill:none;stroke-width:4}
+.gauge .track{stroke:#333}
+.gauge .arc{stroke:#e8e8e8;stroke-linecap:round;stroke-dasharray:151;stroke-dashoffset:151;transition:stroke-dashoffset .8s ease}
+.gauge b{position:absolute;inset:0 0 10px;display:grid;place-items:center;font-size:15px;font-weight:600;font-variant-numeric:tabular-nums}
+.gauge span{position:absolute;left:0;right:0;bottom:7px;font-size:9px;letter-spacing:.1em;color:#888;text-transform:uppercase}
+.today{position:absolute;right:22px;bottom:-17px;background:#000;color:#fff;border:1px solid #333;border-radius:9px;padding:7px 12px 6px;font-size:15px;font-weight:700;letter-spacing:.14em;line-height:1;z-index:3}
+.today small{display:block;text-align:right;font-size:9px;letter-spacing:.2em;color:#999;margin-top:3px;font-weight:600}
+.today.on{outline:2px solid #ff6a00;outline-offset:2px}
+/* ---------- body / dial ---------- */
+.mid{position:relative;flex:1;display:flex;flex-direction:column;align-items:center;padding:14px 20px 8px;min-height:0}
+.labels{width:100%;display:flex;align-items:center;gap:26px;padding:2px 4px 0}
+.tp7{font-size:21px;font-weight:300;letter-spacing:.06em}
+.dot{width:5px;height:5px;border-radius:50%;background:currentColor;opacity:.75}
+.dot.faint{opacity:.3}
+.orange{margin-left:auto;width:15px;height:15px;background:#ff6a00;border-radius:2px;color:#fff;font-size:10px;font-weight:700;display:grid;place-items:center}
+.dialwrap{position:relative;flex:1;width:100%;display:grid;place-items:center;min-height:0;padding:10px 0 4px}
+.dial{overflow:hidden;position:relative;width:min(86vw,430px,calc(100dvh - 435px));aspect-ratio:1;border-radius:50%;cursor:pointer;
+ background:radial-gradient(circle at 35% 30%,#f2f2f4,#d9d9dd 55%,#c2c2c7);
+ box-shadow:inset 0 0 0 1px rgba(0,0,0,.16),inset 0 2px 8px rgba(255,255,255,.8),0 10px 26px rgba(0,0,0,.14);transition:background .45s}
+body.black .dial{background:radial-gradient(circle at 35% 30%,#333335,#1d1d1f 55%,#101011);box-shadow:inset 0 0 0 1px rgba(255,255,255,.12),0 10px 26px rgba(0,0,0,.5)}
+.reel{position:absolute;inset:0;border-radius:50%;will-change:transform}
+.reel .line{position:absolute;left:50%;top:3.5%;width:1px;height:46.5%;background:rgba(0,0,0,.35);transform-origin:bottom}
+body.black .reel .line{background:rgba(255,255,255,.28)}
+.reel .mark{position:absolute;left:24%;top:36%;font-size:11px;letter-spacing:.08em;opacity:.45;transform:rotate(-24deg);font-variant-numeric:tabular-nums}
+.reel .num{position:absolute;right:23%;bottom:31%;font-size:12px;opacity:.4}
+.hub{position:absolute;left:50%;top:50%;width:27%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;overflow:hidden;
+ background:linear-gradient(90deg,#55555a 0 50%,#c9c9ce 50% 100%);box-shadow:inset 0 0 0 1px rgba(0,0,0,.25),0 2px 8px rgba(0,0,0,.2);will-change:transform}
+body.black .hub{background:linear-gradient(90deg,#000 0 50%,#3a3a3d 50% 100%)}
+.hub i{position:absolute;width:5px;height:5px;border-radius:50%;background:rgba(0,0,0,.45);box-shadow:inset 0 1px 1px rgba(255,255,255,.5)}
+.hub i:nth-child(1){left:50%;top:16%;transform:translateX(-50%)}
+.hub i:nth-child(2){left:22%;bottom:24%}
+.hub i:nth-child(3){right:22%;bottom:24%}
+.plusminus{position:absolute;right:2px;bottom:16%;display:flex;flex-direction:column;gap:10px;z-index:2}
+.plusminus button{width:38px;height:38px;border-radius:50%;font-size:19px;font-weight:300;display:grid;place-items:center;
+ background:rgba(255,255,255,.35);box-shadow:inset 0 0 0 1px rgba(0,0,0,.18);color:inherit}
+body.black .plusminus button{background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1px rgba(255,255,255,.16)}
+.plusminus button:active{transform:scale(.93)}
+.rec{position:absolute;left:8px;bottom:9%;width:26px;height:26px;border-radius:50%;background:#6d6d72;box-shadow:inset 0 0 0 1px rgba(0,0,0,.2)}
+body.black .rec{background:#000;box-shadow:inset 0 0 0 1px rgba(255,255,255,.15)}
+/* ---------- bottom panels ---------- */
+.bottom{display:grid;grid-template-columns:1fr 1.15fr 1fr;border-top:1px solid rgba(0,0,0,.28);flex:0 0 auto;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+body.black .bottom{border-top-color:rgba(255,255,255,.16)}
+.panel{min-height:86px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;color:inherit}
+.panel+.panel{border-left:1px solid rgba(0,0,0,.28)}
+body.black .panel+.panel{border-left-color:rgba(255,255,255,.16)}
+.panel .ic{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:rgba(0,0,0,.16);color:#fff}
+body.black .panel .ic{background:rgba(255,255,255,.1)}
+.panel svg{width:20px;height:20px;fill:currentColor}
+.panel label{font-size:10px;letter-spacing:.14em;text-transform:uppercase;opacity:.55;cursor:pointer}
+.panel .secs{font-size:30px;font-weight:300;font-variant-numeric:tabular-nums;line-height:1}
+.panel .secs small{font-size:12px;opacity:.5;letter-spacing:.1em}
+.panel:active{background:rgba(0,0,0,.06)}
+body.black .panel:active{background:rgba(255,255,255,.05)}
+/* flashlight overlay */
+#torch{position:fixed;inset:0;background:#fff;z-index:50;display:none;place-items:center;color:#888;font-size:13px;letter-spacing:.2em;text-transform:uppercase}
+#torch.on{display:grid}
+@media (max-height:640px){.time{font-size:clamp(64px,20vw,96px)}.panel{min-height:68px}.dial{width:min(80vw,calc(100dvh - 400px))}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main class="device">
+  <section class="top">
+    <div class="date" id="date">—</div>
+    <div class="time"><span id="clock">--:--</span><span class="ampm" id="ampm"></span></div>
+    <div class="toprow">
+      <div class="weather">
+        <div class="temp" id="wtemp">—°</div>
+        <div class="cond" id="wcond">Loading weather…</div>
+        <div class="hilo" id="whilo">H:—°&nbsp; L:—°</div>
+        <div class="place">American Fork</div>
+      </div>
+      <div class="gauges">
+        <div class="gauge"><svg viewBox="0 0 58 58"><circle class="track" cx="29" cy="29" r="24"/><circle class="arc" id="arcPrecip" cx="29" cy="29" r="24"/></svg><b id="precip">–%</b><span>Rain</span></div>
+        <div class="gauge"><svg viewBox="0 0 58 58"><circle class="track" cx="29" cy="29" r="24"/><circle class="arc" id="arcHum" cx="29" cy="29" r="24"/></svg><b id="hum">–%</b><span>Humidity</span></div>
+      </div>
+    </div>
+    <button class="today" id="todayBtn" title="Keep screen awake">TODAY<small id="todaySub">00</small></button>
+  </section>
+
+  <section class="mid">
+    <div class="labels"><span class="tp7">TP-7</span><span class="dot"></span><span class="dot faint"></span><span class="orange" id="modeTag">S</span></div>
+    <div class="dialwrap">
+      <div class="dial" id="dial" role="button" tabindex="0" aria-label="Dial — tap to switch silver or black">
+        <div class="reel" id="reel"><div class="line"></div><span class="mark" id="reelMark">96 / 24</span><span class="num">3</span></div>
+        <div class="hub" id="hub"><i></i><i></i><i></i></div>
+      </div>
+      <div class="plusminus">
+        <button id="plus" aria-label="24-hour time">+</button>
+        <button id="minus" aria-label="12-hour time">−</button>
+      </div>
+      <div class="rec" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <nav class="bottom">
+    <button class="panel" id="torchBtn" aria-label="Flashlight">
+      <span class="ic"><svg viewBox="0 0 24 24"><path d="M9 2h6v3l1.5 2.5V21a1 1 0 0 1-1 1h-7a1 1 0 0 1-1-1V7.5L9 5V2zm3 9a2.2 2.2 0 1 0 0 4.4A2.2 2.2 0 0 0 12 11z"/></svg></span>
+      <label>Light</label>
+    </button>
+    <button class="panel" id="secBtn" aria-label="Toggle seconds on the dial">
+      <span class="secs"><span id="secs">00</span><small> SEC</small></span>
+      <label id="secLabel">Reel spinning</label>
+    </button>
+    <button class="panel" id="camBtn" aria-label="Open camera">
+      <span class="ic"><svg viewBox="0 0 24 24"><path d="M9 4 7.5 6H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-3.5L15 4H9zm3 5a4 4 0 1 1 0 8 4 4 0 0 1 0-8z"/></svg></span>
+      <label>Camera</label>
+    </button>
+  </nav>
+</main>
+<div id="torch">Tap to turn off</div>
+<input type="file" id="camInput" accept="image/*" capture="environment" hidden>
+
+<script>
+var $=function(id){return document.getElementById(id)};
+var h24=false, spinning=true, wakeLock=null;
+
+function tick(){
+  var now=new Date(), h=now.getHours(), m=now.getMinutes(), s=now.getSeconds(), ms=now.getMilliseconds();
+  var ampm=h>=12?'PM':'AM', dh=h24?h:((h+11)%12)+1;
+  $('clock').textContent=(h24?String(dh).padStart(2,'0'):dh)+':'+String(m).padStart(2,'0');
+  $('ampm').textContent=h24?'':ampm;
+  $('date').textContent=now.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'});
+  $('secs').textContent=String(s).padStart(2,'0');
+  var start=new Date(now.getFullYear(),0,0), doy=Math.floor((now-start)/864e5);
+  $('todaySub').textContent=String(doy).padStart(2,'0');
+  $('reelMark').textContent=doy+' / '+(now.getFullYear()%100);
+  if(spinning){
+    var deg=((s+ms/1000)/60)*360;
+    $('reel').style.transform='rotate('+deg+'deg)';
+    $('hub').style.transform='translate(-50%,-50%) rotate('+deg+'deg)';
+  }
+  requestAnimationFrame(tick);
+}
+requestAnimationFrame(tick);
+
+/* silver <-> black */
+function toggleTheme(){
+  document.body.classList.toggle('black');
+  $('modeTag').textContent=document.body.classList.contains('black')?'B':'S';
+  if(navigator.vibrate)navigator.vibrate(8);
+}
+$('dial').addEventListener('click',toggleTheme);
+$('dial').addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();toggleTheme();}});
+
+/* + = 24h, − = 12h */
+$('plus').addEventListener('click',function(){h24=true;if(navigator.vibrate)navigator.vibrate(8);});
+$('minus').addEventListener('click',function(){h24=false;if(navigator.vibrate)navigator.vibrate(8);});
+
+/* center panel: pause / resume reel */
+$('secBtn').addEventListener('click',function(){
+  spinning=!spinning;
+  $('secLabel').textContent=spinning?'Reel spinning':'Reel paused';
+});
+
+/* TODAY: keep screen awake */
+$('todayBtn').addEventListener('click',function(){
+  var btn=this;
+  if(wakeLock){wakeLock.release();wakeLock=null;btn.classList.remove('on');return;}
+  if(navigator.wakeLock){
+    navigator.wakeLock.request('screen').then(function(w){
+      wakeLock=w;btn.classList.add('on');
+      w.addEventListener('release',function(){wakeLock=null;btn.classList.remove('on');});
+    }).catch(function(){});
+  }
+});
+
+/* flashlight = full white screen */
+$('torchBtn').addEventListener('click',function(){$('torch').classList.add('on');});
+$('torch').addEventListener('click',function(){this.classList.remove('on');});
+
+/* camera */
+$('camBtn').addEventListener('click',function(){$('camInput').click();});
+
+/* weather — American Fork, UT via Open-Meteo (no key) */
+var CODES={0:'Clear',1:'Mostly clear',2:'Partly cloudy',3:'Overcast',45:'Fog',48:'Fog',51:'Light drizzle',53:'Drizzle',55:'Drizzle',56:'Freezing drizzle',57:'Freezing drizzle',61:'Light rain',63:'Rain',65:'Heavy rain',66:'Freezing rain',67:'Freezing rain',71:'Light snow',73:'Snow',75:'Heavy snow',77:'Snow grains',80:'Light showers',81:'Showers',82:'Heavy showers',85:'Snow showers',86:'Snow showers',95:'Thunderstorm',96:'Thunderstorm',99:'Thunderstorm'};
+function setGauge(arcId,valId,pct){
+  $(valId).textContent=Math.round(pct)+'%';
+  $(arcId).style.strokeDashoffset=151-(151*Math.max(0,Math.min(100,pct))/100);
+}
+function loadWeather(){
+  var url='https://api.open-meteo.com/v1/forecast?latitude=40.3769&longitude=-111.7958'
+    +'&current=temperature_2m,relative_humidity_2m,weather_code'
+    +'&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max'
+    +'&temperature_unit=fahrenheit&timezone=America%2FDenver&forecast_days=1';
+  fetch(url).then(function(r){return r.json();}).then(function(d){
+    if(!d.current)throw new Error('no data');
+    var c=d.current,day=d.daily;
+    $('wtemp').textContent=Math.round(c.temperature_2m)+'°';
+    $('wcond').textContent=CODES[c.weather_code]||'—';
+    $('whilo').textContent='H:'+Math.round(day.temperature_2m_max[0])+'°  L:'+Math.round(day.temperature_2m_min[0])+'°';
+    setGauge('arcPrecip','precip',day.precipitation_probability_max[0]||0);
+    setGauge('arcHum','hum',c.relative_humidity_2m||0);
+  }).catch(function(){
+    /* fallback source */
+    fetch('https://wttr.in/American%20Fork,UT?format=j1').then(function(r){return r.json();}).then(function(d){
+      var c=d.current_condition[0],day=d.weather[0];
+      var rain=0;day.hourly.forEach(function(h){rain=Math.max(rain,+h.chanceofrain||0);});
+      $('wtemp').textContent=c.temp_F+'°';
+      $('wcond').textContent=c.weatherDesc[0].value.trim();
+      $('whilo').textContent='H:'+day.maxtempF+'°  L:'+day.mintempF+'°';
+      setGauge('arcPrecip','precip',rain);
+      setGauge('arcHum','hum',+c.humidity||0);
+    }).catch(function(){$('wcond').textContent='Weather unavailable';});
+  });
+}
+loadWeather();
+setInterval(loadWeather,15*60*1000);
+document.addEventListener('visibilitychange',function(){if(!document.hidden)loadWeather();});
+</script>
+</body>
+</html>
